@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BESS nedir, nasıl çalışır? · Next</title>
+<meta name="description" content="Şebeke ölçekli depolamanın nasıl çalıştığı, hangi hizmetleri verdiği ve yenilenebilir enerji için neden gerekli olduğu.">
+<link rel="preload" href="assets/fonts/nowalt-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=15">
+<link rel="stylesheet" href="css/ic.css?v=15">
+<!-- SEO -->
+<link rel="canonical" href="https://commonmedia13.github.io/bosfora-next/blog-bess-nedir.html">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Next">
+<meta property="og:title" content="BESS nedir, nasıl çalışır? · Next">
+<meta property="og:description" content="Şebeke ölçekli depolamanın nasıl çalıştığı, hangi hizmetleri verdiği ve yenilenebilir enerji için neden gerekli olduğu.">
+<meta property="og:url" content="https://commonmedia13.github.io/bosfora-next/blog-bess-nedir.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BESS nedir, nasıl çalışır? · Next">
+<meta name="twitter:description" content="Şebeke ölçekli depolamanın nasıl çalıştığı, hangi hizmetleri verdiği ve yenilenebilir enerji için neden gerekli olduğu.">
+<meta property="og:image" content="https://commonmedia13.github.io/bosfora-next/assets/og-paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://commonmedia13.github.io/bosfora-next/assets/og-paylasim.jpg">
+<meta name="robots" content="noindex, nofollow">
+<!-- /SEO -->
+</head>
+<body class="icsayfa">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="nok" viewBox="0 0 14 14"><g fill="currentColor"><circle cx="2" cy="7" r="1"/><circle cx="5" cy="7" r="1"/><circle cx="8" cy="7" r="1"/><circle cx="11" cy="7" r="1"/><circle cx="8.6" cy="4.2" r="1"/><circle cx="8.6" cy="9.8" r="1"/></g></symbol>
+  <symbol id="asagi" viewBox="0 0 9 6"><g fill="currentColor"><circle cx="1" cy="1" r=".85"/><circle cx="4.5" cy="4.5" r=".85"/><circle cx="8" cy="1" r=".85"/><circle cx="2.75" cy="2.75" r=".85"/><circle cx="6.25" cy="2.75" r=".85"/></g></symbol>
+</svg>
+
+<header class="ust" id="ust">
+  <div class="ust__ic">
+    <a class="ust__logo" href="index.html" aria-label="Next ana sayfa"><img class="l1" src="assets/img/logo-next-siyah.png" alt="Next"><img class="l2" src="assets/img/logo-next-koyu.png" alt=""></a>
+    <div class="sekme"><button type="button" aria-haspopup="true">Uzmanlık<svg><use href="#asagi"/></svg></button>
+      <div class="sekme__alt"><a href="uzmanlik.html#depolama">Şebeke ölçekli depolama</a><a href="uzmanlik.html#teknoloji">Batarya teknolojisi</a><a href="uzmanlik.html#hizmetler">Frekans ve arbitraj hizmetleri</a></div></div>
+    <div class="sekme"><button type="button" aria-haspopup="true">Projeler<svg><use href="#asagi"/></svg></button>
+      <div class="sekme__alt"><a href="projeler.html#eskisehir">Eskişehir · 50 MWe</a><a href="projeler.html#kayseri">Kayseri · 50 MWe</a></div></div>
+    <div class="sekme"><a href="yatirim.html">Yatırım</a></div>
+    <div class="sekme"><button type="button" aria-haspopup="true">Hakkımızda<svg><use href="#asagi"/></svg></button>
+      <div class="sekme__alt"><a href="hakkimizda.html">Next'i tanıyın</a><a href="hakkimizda.html#grup">Bosfora Holding grubu</a></div></div>
+    <div class="sekme"><button type="button" aria-haspopup="true">Kaynaklar<svg><use href="#asagi"/></svg></button>
+      <div class="sekme__alt"><a href="kaynaklar.html#haberler">Haberler</a><a href="kaynaklar.html#blog">Blog</a></div></div>
+    <a class="ust__cta mono" href="iletisim.html" data-kar>Bize ulaşın</a>
+  </div>
+  <div class="ust__mob"><a class="ust__mlogo" href="index.html" aria-label="Next ana sayfa"><img class="l1" src="assets/img/logo-next-siyah.png" alt="Next"><img class="l2" src="assets/img/logo-next-koyu.png" alt=""></a><i></i><button class="burger" type="button" aria-label="Menüyü aç" id="burger"><svg viewBox="0 0 16 16" fill="currentColor"><circle cx="3" cy="3" r="1.3"/><circle cx="8" cy="3" r="1.3"/><circle cx="13" cy="3" r="1.3"/><circle cx="3" cy="8" r="1.3"/><circle cx="8" cy="8" r="1.3"/><circle cx="13" cy="8" r="1.3"/><circle cx="3" cy="13" r="1.3"/><circle cx="8" cy="13" r="1.3"/><circle cx="13" cy="13" r="1.3"/></svg></button></div>
+</header>
+<nav class="mmenu" id="mmenu" aria-label="Menü">
+  <button class="mmenu__kapa" type="button" aria-label="Menüyü kapat" id="kapa"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+  <div class="mmenu__l"><a href="uzmanlik.html">Uzmanlık</a><a href="projeler.html">Projeler</a><a href="yatirim.html">Yatırım</a><a href="hakkimizda.html">Hakkımızda</a><a href="kaynaklar.html">Kaynaklar</a></div>
+  <a class="mmenu__cta" href="iletisim.html"><span>Bize ulaşın</span><svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M12 38 37 13M17 12h21v21"/></svg></a>
+</nav>
+
+<main>
+<section class="sa" data-tema="koyu" style="height:72vh">
+  <picture><img src="assets/img/haber-kabin.webp" alt="Batarya kabini, proje görselleştirmesi"></picture>
+  <div class="sa__m"><div><div class="sa__yol mono"><a href="index.html">Next</a><span>/</span><a href="kaynaklar.html">Kaynaklar</a><span>/</span>Blog</div><h1 class="t48" data-harf="hemen">Batarya enerji depolama sistemi (BESS) nedir, nasıl çalışır?</h1></div><p class="sa__alt t16 gel">Şebeke ölçekli depolamanın nasıl çalıştığı, hangi hizmetleri verdiği ve yenilenebilir enerji için neden gerekli olduğu.</p></div>
+  <span class="not">Proje görselleştirmesi</span>
+</section>
+<article class="makale" data-tema="acik">
+  <aside class="makale__yan t12"><div>Tür<b class="t16">Blog</b></div><div>Tarih<b class="t16">24 Kasım 2026</b></div><div>Okuma<b class="t16">5 dakika</b></div></aside>
+  <div class="makale__m t20">
+    <h2 class="t36">Kısaca BESS</h2>
+    <p>Batarya enerji depolama sistemi (BESS, <i>battery energy storage system</i>), elektriği bataryalarda kimyasal enerji olarak saklayan ve ihtiyaç duyulduğunda yeniden elektrik olarak şebekeye veren sistemdir. Şebeke ölçekli bir BESS, onlarca batarya kabininden oluşan ve doğrudan iletim ya da dağıtım şebekesine bağlanan bir santraldir.</p>
+    <h2 class="t36">Neden gerekli?</h2>
+    <p>Elektrik şebekesinde üretim ile tüketimin her an dengede olması gerekir. Güneş ve rüzgâr santralleri ise enerjiyi hava koşullarına bağlı olarak üretir: güneş öğle saatlerinde en yüksek üretime ulaşır, tüketim ise çoğu zaman akşam saatlerinde artar. Depolama, bu iki zaman arasında köprü kurar.</p>
+    <blockquote class="t24">Enerjide güçlü olmak, sadece elektrik üretmek değildir. Üretilen enerjiyi depolamak, doğru zamanda kullanmak ve ihtiyaç duyulan yere ulaştırmak da gerekir.<br><span class="t12">Mehmet Balıkçı · Yönetim Kurulu Başkanı, Bosfora Holding</span></blockquote>
+    <h2 class="t36">Bir BESS neyden oluşur?</h2>
+    <ul>
+      <li><b>Batarya modülleri:</b> hücreler modüllerde, modüller raflarda, raflar kabinlerde bir araya gelir.</li>
+      <li><b>Batarya yönetim sistemi (BMS):</b> her hücrenin gerilimini, sıcaklığını ve sağlık durumunu izler.</li>
+      <li><b>Güç dönüşüm sistemi (PCS):</b> bataryanın doğru akımını şebekenin alternatif akımına, şarjda ise tersine çevirir.</li>
+      <li><b>Enerji yönetim sistemi (EMS):</b> santralin ne zaman şarj, ne zaman deşarj olacağını planlar.</li>
+      <li><b>Termal yönetim ve yangın güvenliği:</b> kabinlerin sıcaklığını kontrol eder, olası bir arızayı erken algılar.</li>
+      <li><b>Trafo ve şalt:</b> santrali şebekenin gerilim seviyesine bağlar.</li>
+    </ul>
+    <figure><img src="assets/img/sayfa/saha-gun-k.webp" alt="Şebeke ölçekli batarya depolama sahası" loading="lazy"><figcaption class="t12">Şebeke ölçekli batarya sahası · proje görselleştirmesi</figcaption></figure>
+    <h2 class="t36">MW ile MWh farkı</h2>
+    <p>Bir depolama santrali iki rakamla tanımlanır. <b>Güç (MW)</b>, santralin bir anda şebekeye verebileceği enerji miktarıdır. <b>Kapasite (MWh)</b>, santralin toplamda ne kadar enerji saklayabildiğidir. Kapasitenin güce bölümü deşarj süresini verir: örneğin 50 MWe güç ve 100 MWh kapasiteye sahip bir santral, tam güçte iki saat boyunca enerji verebilir.</p>
+    <h2 class="t36">Hangi hizmetleri verir?</h2>
+    <ul>
+      <li><b>Frekans kontrolü:</b> şebeke frekansı dengeden saptığında santral saniyeler içinde güç vererek ya da çekerek dengeye katkı sağlar.</li>
+      <li><b>Enerji arbitrajı:</b> enerji, fiyatın ve talebin düşük olduğu saatte depolanır, yüksek olduğu saatte şebekeye verilir.</li>
+    </ul>
+    <h2 class="t36">Neden LFP?</h2>
+    <p>Lityum demir fosfat (LFP) hücreler, termal açıdan kararlı yapıları ve uzun çevrim ömürleriyle şebeke ölçekli depolamada yaygın olarak tercih edilir. Kobalt içermemeleri de tedarik açısından avantaj sağlar.</p>
+    <h2 class="t36">Next ne yapıyor?</h2>
+    <p>Next, Eskişehir ve Kayseri'de 50'şer MWe gücünde iki şebeke ölçekli depolama santrali geliştiriyor. Eskişehir projesi 100 MWh kullanılabilir kapasiteyle planlanıyor. İki proje de geliştirme aşamasında.</p>
+    <p><a class="dugme siyah mono" href="projeler.html">Projeleri inceleyin</a></p>
+    <div class="liste sonraki"><a class="sat t16" href="haber-tanisma-etkinligi.html"><span>Bosfora Holding Tanışma Etkinliği'nde Next tanıtıldı</span><span class="tar">19 Kasım 2026</span><span class="ok">Sıradaki yazı<svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 8l6-6M3 2h5v5"/></svg></span></a></div>
+  </div>
+</article>
+</main>
+
+<footer class="alt be" id="alt" data-tema="koyu">
+  <nav class="alt-bir" aria-label="Alt bilgi ana gezinme"><a class="alt-h" href="uzmanlik.html"><span>Uzmanlık</span><svg class="alt-ok" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M12 38 37 13M17 12h21v21"/></svg></a><a class="alt-h" href="projeler.html"><span>Projeler</span><svg class="alt-ok" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M12 38 37 13M17 12h21v21"/></svg></a><a class="alt-h" href="yatirim.html"><span>Yatırım</span><svg class="alt-ok" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M12 38 37 13M17 12h21v21"/></svg></a><a class="alt-h" href="hakkimizda.html"><span>Hakkımızda</span><svg class="alt-ok" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M12 38 37 13M17 12h21v21"/></svg></a><a class="alt-h" href="kaynaklar.html"><span>Kaynaklar</span><svg class="alt-ok" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M12 38 37 13M17 12h21v21"/></svg></a></nav>
+  <nav class="alt-iki" aria-label="Alt bilgi ikincil gezinme">
+    <a class="ana" href="index.html">Ana sayfa</a>
+    <div><a href="iletisim.html">İletişim</a><a href="hakkimizda.html#grup">Bosfora Holding grubu</a><a href="https://bosforaholding.com" target="_blank" rel="noopener">bosforaholding.com</a></div>
+  </nav>
+  <div class="alt-uc">
+    <p class="telif">© 2026 Next Perakende Elektrik Tedarik ve Satış A.Ş. · Bir Bosfora Holding iştirakidir.</p>
+    <a class="alt-marka" href="index.html" aria-label="Next ana sayfa"><img src="assets/img/logo-next-koyu.png" alt="Next" loading="lazy"></a>
+    <div class="alt-sos">
+      <a href="https://www.instagram.com/next.bess" target="_blank" rel="noopener" aria-label="Instagram @next.bess"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1.5" y="1.5" width="15" height="15" rx="4.5"/><circle cx="9" cy="9" r="3.6"/><circle cx="13.4" cy="4.6" r=".9" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://nextbatarya.com.tr" target="_blank" rel="noopener" aria-label="nextbatarya.com.tr"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="9" r="7.5"/><path d="M1.5 9h15M9 1.5c2.2 2.3 2.2 12.7 0 15M9 1.5c-2.2 2.3-2.2 12.7 0 15"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/ic.js?v=15"></script>
+</body>
+</html>
